@@ -1,0 +1,2 @@
+# shootmasters-game
+Shootmasters browsergame
